@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "fps": 75,
+  "feature_names": [
+    "rainfall_rate",
+    "drop_diameter"
+  ],
+  "features": {
+    "rainfall_rate": {
+      "type": "continuous",
+      "min": 2.0,
+      "max": 120.0,
+      "unit": "mm/h",
+      "description": "Continuous parameter: rainfall_rate"
+    },
+    "drop_diameter": {
+      "type": "continuous",
+      "min": 0.5,
+      "max": 5.0,
+      "unit": "mm",
+      "description": "Continuous parameter: drop_diameter"
+    }
+  },
+  "num_features": 2
+}
